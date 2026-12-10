@@ -1,0 +1,273 @@
+[
+  {
+    "company_name": "Deutsche Bank",
+    "domain": "db.com",
+    "employee_count": 89742,
+    "industry": "Banking (universal bank; financial services)",
+    "industry_category": "banking",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "DWS Group GmbH & Co. KGaA",
+      "Deutsche Bank Europe GmbH",
+      "Postbank (brand)",
+      "BHW (brand)",
+      "Deutsche Numis (brand)"
+    ],
+    "sources": [
+      "https://www.db.com/who-we-are/index?language_id=1",
+      "https://www.db.com/grounding-page?language_id=1",
+      "https://www.db.com/imprint?kid=imprint.inter-cslken.footer",
+      "https://www.db.com/legal-resources/corporate-and-regulatory-disclosures/index?language_id=1",
+      "https://stockanalysis.com/quote/etr/DBK/employees/",
+      "https://investor-relations.db.com/files/documents/quarterly-results/2026/FDS-Q1-2026-29042026.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1159508/000115950825000020/deutschebankag-20241231.htm",
+      "https://profiles.crustdata.com/company/deutsche-bank",
+      "https://www.reveliolabs.com/companies/deutsche-bank/employees",
+      "https://en.m.wikipedia.org/wiki/Deutsche_Bank",
+      "https://en.wikipedia.org/wiki/DWS_Group"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Allianz",
+    "domain": "allianz.com",
+    "employee_count": 156000,
+    "industry": "Financial services (insurance and asset management)",
+    "industry_category": "insurance",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "Allianz France",
+      "Allianz Global Investors",
+      "Allianz Life",
+      "Allianz Trade",
+      "PIMCO"
+    ],
+    "sources": [
+      "https://www.allianz.com/en/about-us/company/company-structure-holdings.html",
+      "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/about-us/who-we-are/at-a-glance/en-Allianz-fact-sheet.pdf",
+      "https://www.allianz.com/en/investor_relations/shareholders/faq.html",
+      "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/results-reports/annual-report/ar-2025/en-allianz-se-annual-report-2025.pdf",
+      "https://en.wikipedia.org/wiki/Allianz",
+      "https://stockanalysis.com/quote/etr/ALV/employees/",
+      "https://www.globaldata.com/company-profile/allianz-se/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Munich Re",
+    "domain": "munichre.com",
+    "employee_count": 43982,
+    "industry": "Reinsurance, primary insurance and insurance-related risk solutions",
+    "industry_category": "insurance",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "ERGO Group",
+      "MEAG (Munich ERGO Asset Management GmbH)",
+      "Munich Reinsurance America",
+      "Hartford Steam Boiler Inspection and Insurance Company (HSB)",
+      "HDFC ERGO General Insurance Company"
+    ],
+    "sources": [
+      "https://www.munichre.com/en/company/about-munich-re/facts-figures.html",
+      "https://www.munichre.com/en/company/about-munich-re.html",
+      "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/SFCR-Munich-Re-Group-2025.pdf/_jcr_content/renditions/original./SFCR-Munich-Re-Group-2025.pdf",
+      "https://en.wikipedia.org/wiki/Munich_Re",
+      "https://en.wikipedia.org/wiki/Ergo_Group",
+      "https://en.wikipedia.org/wiki/Munich_Reinsurance_America",
+      "https://www.munichre.com/content/dam/munichre/mrwebsiteslaunches/2025-annual-report/MunichRe-Group-Annual-Report-2025-en.pdf/_jcr_content/renditions/original./MunichRe-Group-Annual-Report-2025-en.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Commerzbank",
+    "domain": "commerzbank.com",
+    "employee_count": 40390,
+    "industry": "Commercial banking (universal bank, Private and Small-Business Customers and Corporate Clients)",
+    "industry_category": "banking",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "mBank S.A. (Poland, majority stake of 69.3% per Commerzbank press release)",
+      "comdirect (Germany; legally merged into Commerzbank AG in November 2020, continues as a brand)",
+      "Commerz Real (Germany, described as fully owned)"
+    ],
+    "sources": [
+      "https://www.commerzbank.de/group/newsroom/publications/commerzbanks-general-presentation.pdf",
+      "https://www.commerzbank.de/group/newsroom/press-releases/mbank.html",
+      "https://www.commerzbank.de/group/newsroom/press-releases/comdirect-equity-stake.html",
+      "https://en.wikipedia.org/wiki/Comdirect_Bank",
+      "https://en.wikipedia.org/wiki/Commerzbank",
+      "https://www.wikiwand.com/en/articles/Commerzbank",
+      "https://stockanalysis.com/quote/etr/CBK/employees/",
+      "https://www.weforum.org/organizations/commerzbank"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "E.ON",
+    "domain": "eon.com",
+    "employee_count": 78270,
+    "industry": "Energy networks and customer solutions (electricity and gas distribution, grid infrastructure, energy retail)",
+    "industry_category": "energy",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "Westnetz GmbH",
+      "Bayernwerk Netz GmbH",
+      "Avacon",
+      "E.ON UK",
+      "Essent"
+    ],
+    "sources": [
+      "https://annualreport.eon.com/content/dam/eon-annualreport/documents/en/GB25-gesamt-EN_final.pdf",
+      "https://sec.com.pl/wp-content/uploads/2026/02/gb25-gesamt-en_final.pdf",
+      "https://annualreport.eon.com/content/dam/eon-annualreport/documents/en/EON%20Sustainability%20Factbook%202025.pdf",
+      "https://financialfilings.com/filings/eon-se/annual-report/2025/5355907/",
+      "https://stockanalysis.com/quote/etr/EOAN/employees/",
+      "https://companydata.com/company-profile/eon/",
+      "https://www.gem.wiki/E100000001454_direct_subsidiaries",
+      "https://factrail.ai/organizations/e-on",
+      "https://en.wikipedia.org/wiki/E.ON_UK",
+      "https://www.cisco.com/site/us/en/about/case-studies-customer-stories/eon.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Helios Kliniken",
+    "domain": "helios-gesundheit.de",
+    "employee_count": 78000,
+    "industry": "Private hospital operation and outpatient healthcare services in Germany",
+    "industry_category": "healthcare",
+    "country": "Germany",
+    "parent_company": "Fresenius SE & Co. KGaA",
+    "subsidiaries": [
+      "Humaine Kliniken GmbH (majority stake acquired 2006)",
+      "Damp Group (94.7% stake acquired 2011)",
+      "Quirónsalud (Spain; sister company under Helios Health holding, not a direct subsidiary of Helios Kliniken GmbH)",
+      "Wittgensteiner Kliniken (acquired by Fresenius 2001, hospitals later operated under Helios brand)"
+    ],
+    "sources": [
+      "https://www.fresenius.com/worldwide",
+      "https://en.wikipedia.org/wiki/Fresenius_(company)",
+      "https://www.fresenius.com/sites/default/files/2021-11/20060320.pdf",
+      "https://www.fresenius.com/sites/default/files/2021-11/2005_10_14.pdf",
+      "https://www.fresenius.com/sites/default/files/2021-11/FSE_Wipperfuerth_191112_e.pdf",
+      "https://www.noerr.com/en/press/fresenius-becomes-the-largest-hospital-operator-in-europa",
+      "https://www.fresenius.com/node/7412",
+      "https://www.fresenius.com/",
+      "https://contactout.com/company/Helios-Kliniken-GmbH-8916",
+      "https://www.reveliolabs.com/companies/helios-kliniken/employees",
+      "https://jobspipe.dev/hiring/helios-gesundheit.de"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Siemens Healthineers",
+    "domain": "siemens-healthineers.com",
+    "employee_count": 73840,
+    "industry": "Medical technology (diagnostic imaging, laboratory diagnostics, radiation oncology, and interventional/advanced therapies)",
+    "industry_category": "medical_technology",
+    "country": "Germany",
+    "parent_company": "Siemens AG (holds about 67%; planned to transfer 34.1% to Siemens AG shareholders via direct spin-off in fiscal 2027)",
+    "subsidiaries": [
+      "Varian Medical Systems, Inc. (acquired 2021; forms the Varian segment)",
+      "Siemens Healthineers Holdings, LLC (Wilmington, DE, USA)",
+      "Siemens Healthineers Innovation GmbH & Co. KG (Röttenbach, Germany)",
+      "Siemens Healthineers Nederland B.V. (The Hague, Netherlands)",
+      "Siemens Healthineers Beteiligungen GmbH & Co. KG (Röttenbach, Germany)"
+    ],
+    "sources": [
+      "https://financialfilings.com/filings/siemens-healthineers-ag/annual-report/2025/9027530/",
+      "https://assets.new.siemens.com/siemens/assets/api/uuid:428ea18a-e7ab-4f93-a160-33908f1c3540/Siemens-Annual-Report-2025.pdf",
+      "https://www.siemens-healthineers.com/press/releases/separation",
+      "https://www.siemens.com/siemensreport",
+      "https://www.bloomberg.com/news/articles/2026-12-10/siemens-finalizes-healthineers-spinoff-plan-with-tech-in-focus",
+      "https://finance.yahoo.com/sectors/healthcare/articles/siemens-plans-shareholder-vote-siemens-113123101.html",
+      "https://press.siemens.com/global/en/pressrelease/siemens-plans-deconsolidate-siemens-healthineers",
+      "https://www.annualreports.com/HostedData/AnnualReportArchive/s/siemens-healthineers_2021.pdf",
+      "https://www.bccresearch.com/company-index/profile/siemens-healthineers-ag",
+      "https://finance.yahoo.com/quote/SEMHF/profile/",
+      "https://en.wikipedia.org/wiki/Siemens_Healthineers",
+      "https://www.sec.gov/Archives/edgar/data/203527/000119312520244789/d931477ddefm14a.htm"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Swiss Re",
+    "domain": "swissre.com",
+    "employee_count": 14893,
+    "industry": "Reinsurance (insurance and risk transfer)",
+    "industry_category": "insurance",
+    "country": "Switzerland",
+    "parent_company": null,
+    "subsidiaries": [
+      "Swiss Re Europe SA",
+      "Swiss Re International SE",
+      "Swiss Re Corporate Solutions America Insurance Corp.",
+      "First Specialty Insurance Corp."
+    ],
+    "sources": [
+      "https://www.swissre.com/dam/jcr:a7e9dca5-1911-404d-bc9d-a8875ca7cab9/2025-annual-report.pdf",
+      "https://www.swissre.com/about-us/inclusive-culture-in-Swiss-Re/people-related-data.html",
+      "https://www.swissre.com/dam/jcr:0f74b8a4-7528-4654-80f5-d119ec47c37d/2026-half-year-report.pdf",
+      "https://www.marketscreener.com/quote/stock/SWISS-RE-LTD-9365870/company-group/",
+      "https://au.marketscreener.com/quote/stock/SWISS-RE-LTD-9365870/company-group/",
+      "https://www.marketscreener.com/quote/stock/SWISS-RE-LTD-9365870/company/",
+      "https://en.wikipedia.org/wiki/Swiss_Re"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Stadtwerke München",
+    "domain": "swm.de",
+    "employee_count": 12988,
+    "industry": "Municipal energy supply (electricity, gas, district heating, water) with public transport and telecommunications subsidiaries",
+    "industry_category": "energy",
+    "country": "Germany",
+    "parent_company": "Landeshauptstadt München (City of Munich), sole shareholder via Stadtwerke München GmbH",
+    "subsidiaries": [
+      "SWM Versorgungs GmbH",
+      "SWM Infrastruktur GmbH & Co. KG",
+      "Münchner Verkehrsgesellschaft mbH (MVG)",
+      "M-net Telekommunikations GmbH",
+      "Bayerngas GmbH"
+    ],
+    "sources": [
+      "https://www.swm.de/dam/doc/swm/swm-geschaeftsbericht.pdf",
+      "https://www.lobbyregister.bundestag.de/media/0d/5f/828601/swm-geschaeftsbericht.pdf",
+      "https://de.wikipedia.org/wiki/Stadtwerke_M%C3%BCnchen_GmbH",
+      "https://www.muenchenwiki.de/wiki/Stadtwerke_M%C3%BCnchen",
+      "https://www.wikiwand.com/en/articles/Stadtwerke_M%C3%BCnchen",
+      "https://en.wikipedia.org/wiki/Stadtwerke_M%C3%BCnchen",
+      "https://www.wikiwand.com/de/Stadtwerke_M%C3%BCnchen",
+      "https://www.stromvergleich.energy/stromanbieter/stadtwerke-muenchen/",
+      "https://www.reveliolabs.com/companies/stadtwerke-munchen/employees"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Rischart Bäckerei",
+    "domain": "rischart.de",
+    "employee_count": 550,
+    "industry": "Bakery, confectionery and café operator (family-run, Munich)",
+    "industry_category": "food_and_agriculture",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [],
+    "sources": [
+      "https://de.wikipedia.org/wiki/Rischart",
+      "https://www.rischart.de/impressum/",
+      "https://www.rischart.de/ueber-rischart/ueber-uns/",
+      "https://www.rischart.de/karriere/arbeiten-bei-rischart/",
+      "https://de.indeed.com/cmp/Max-Rischart's-Backhaus-Kg",
+      "https://muenchenerjobs.de/organization/max-rischarts-backhaus-kg",
+      "https://www.muenchenwiki.de/wiki/Rischart's_Backhaus",
+      "https://app.implisense.com/en/companies/max-rischart-s-backhaus-kg-muenchen--DEB2FM3G1L83",
+      "https://orte.muenchen.de/573.html"
+    ],
+    "confidence": "medium"
+  }
+]
