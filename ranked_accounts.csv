@@ -1,0 +1,11 @@
+﻿company_name,domain,score,employee_count,tier,reason,next_step
+Allianz,allianz.com,100,156000,A,"Very large company (156,000 employees); insurance (high security pressure); Germany (EU)",Contact the head of IT security
+Deutsche Bank,db.com,100,89742,A,"Very large company (89,742 employees); banking (high security pressure); Germany (EU)",Contact the head of IT security
+E.ON,eon.com,100,78270,A,"Very large company (78,270 employees); energy (high security pressure); Germany (EU)",Contact the head of IT security
+Helios Kliniken,helios-gesundheit.de,100,78000,A,"Very large company (78,000 employees); healthcare (high security pressure); Germany (EU)",Contact the head of IT security
+Munich Re,munichre.com,100,43982,A,"Very large company (43,982 employees); insurance (high security pressure); Germany (EU)",Contact the head of IT security
+Commerzbank,commerzbank.com,100,40390,A,"Very large company (40,390 employees); banking (high security pressure); Germany (EU)",Contact the head of IT security
+Stadtwerke München,swm.de,100,12988,A,"Very large company (12,988 employees); energy (high security pressure); Germany (EU)",Contact the head of IT security
+Siemens Healthineers,siemens-healthineers.com,85,73840,A,"Very large company (73,840 employees); medical technology (medium security pressure); Germany (EU)",Contact the head of IT security
+Swiss Re,swissre.com,85,14893,A,"Very large company (14,893 employees); insurance (high security pressure); Switzerland",Contact the head of IT security
+Rischart Bäckerei,rischart.de,70,550,B,Mid-size company (550 employees); food and agriculture (medium security pressure); Germany (EU),"Check fit, then contact IT or HR"
