@@ -1,4 +1,4 @@
-# Daily Account Digest (12.12.2026)
+# Daily Account Digest (17.12.2026)
 
 Start your day with these accounts:
 
@@ -34,10 +34,13 @@ Start your day with these accounts:
 - Why: Very large company (73,840 employees); medical technology (medium security pressure); Germany (EU)
 - Next step: Contact the head of IT security
 
-**9. Swiss Re** (Tier A, 85 pts)
-- Why: Very large company (14,893 employees); insurance (high security pressure); Switzerland
+**9. STIHL** (Tier A, 85 pts)
+- Why: Very large company (20,246 employees); manufacturing (medium security pressure); Germany (EU)
 - Next step: Contact the head of IT security
 
-**10. Rischart Bäckerei** (Tier B, 70 pts)
-- Why: Mid-size company (550 employees); food and agriculture (medium security pressure); Germany (EU)
-- Next step: Check fit, then contact IT or HR
+**10. Swisscom** (Tier A, 85 pts)
+- Why: Very large company (19,887 employees); telecommunications (high security pressure); Switzerland
+- Next step: Contact the head of IT security
+
+
+No new accounts in this run.

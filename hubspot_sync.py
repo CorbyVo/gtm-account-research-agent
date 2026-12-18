@@ -1,11 +1,11 @@
 import os
 import requests
 from dotenv import load_dotenv
-
+import sys
 from merge import load_merged
 
 load_dotenv()
-token = os.getenv("HUBSPOT_ACCESS_TOKEN")
+token = os.getenv("HUBSPOT_TOKEN")
 if not token:
     raise SystemExit("HUBSPOT_TOKEN is missing in .env")
 
@@ -58,9 +58,15 @@ def sync_company(company):
 
 
 if __name__ == "__main__":
+    failed = []
     for company in load_merged():
         try:
             sync_company(company)
         except requests.RequestException as error:  # one failure doesn't stop the loop
             detail = error.response.text if error.response is not None else error
             print(f"Failed: {company['company_name']}: {detail}")
+            failed.append(company["company_name"]) 
+
+    if failed:                                              
+        print("Failed companies:", ", ".join(failed))        
+        sys.exit(1)

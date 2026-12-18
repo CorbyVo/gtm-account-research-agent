@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 presentation_notes.md
+run.log
+new_accounts.json

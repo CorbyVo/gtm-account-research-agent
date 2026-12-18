@@ -269,5 +269,195 @@
       "https://orte.muenchen.de/573.html"
     ],
     "confidence": "medium"
+  },
+  {
+    "company_name": "STIHL",
+    "domain": "stihl.com",
+    "employee_count": 20246,
+    "industry": "Manufacture and distribution of power tools for forestry, agriculture, garden and landscape maintenance, construction, and private garden owners",
+    "industry_category": "manufacturing",
+    "country": "Germany",
+    "parent_company": "STIHL Holding AG & Co. KG",
+    "subsidiaries": [
+      "STIHL International GmbH (Waiblingen)",
+      "STIHL Vertriebszentrale AG & Co. KG (Dieburg)",
+      "Mogatec GmbH (Drebach)",
+      "ZAMA Holding GmbH (Waiblingen)",
+      "STIHL Kettenwerk GmbH & Co. KG (Waiblingen)"
+    ],
+    "sources": [
+      "https://corporate.stihl.com/en/about-stihl/company/figures",
+      "https://www.stihlusa.com/en/support-events/about-stihl/press/stihl-group-2025-report",
+      "https://icr.stihl.com/2025/index.html",
+      "https://icr.stihl.com/2025/financial-statements/companies-of-the-stihl-group/index.html",
+      "https://icr.stihl.com/2025/legal-notice/index.html",
+      "https://icr.stihl.com/2025/financial-statements/supplement-to-the-financial-statements/index.html",
+      "https://en.wikipedia.org/wiki/Stihl",
+      "https://en.wikipedia.org/wiki/Zama_Group"
+    ],
+    "confidence": "high"
+  },
+  {
+    "company_name": "Swisscom",
+    "domain": "swisscom.ch",
+    "employee_count": 19887,
+    "industry": "Integrated telecommunications services (fixed-line, mobile, broadband, TV) in Switzerland and Italy",
+    "industry_category": "telecommunications",
+    "country": "Switzerland",
+    "parent_company": null,
+    "subsidiaries": [
+      "Fastweb + Vodafone (Italy; Fastweb S.p.A. with Vodafone Italia merged in)",
+      "cablex Ltd (network construction and maintenance)",
+      "Swisscom Broadcast Ltd (broadcast services)",
+      "Swisscom Directories Ltd (localsearch, online directories)"
+    ],
+    "sources": [
+      "https://www.swisscom.ch/en/about/news/2025/02/13-results-2024.html",
+      "https://www.swisscom.ch/en/about/fastweb-and-vodafone.html",
+      "https://www.swisscom.ch/en/about/news/2026/03/19-italien.html",
+      "https://en.wikipedia.org/wiki/Swisscom",
+      "https://www.marketscreener.com/quote/stock/SWISSCOM-AG-2955930/news/Swisscom-Annual-results-2024-49042963/",
+      "https://en.wikipedia.org/wiki/Fastweb_(telecommunications_company)",
+      "https://en.wikipedia.org/wiki/Fastweb_%2B_Vodafone",
+      "https://www.annualreports.com/HostedData/AnnualReportArchive/s/OTC_SWZCF_2021.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "TeamViewer",
+    "domain": "teamviewer.com",
+    "employee_count": 1925,
+    "industry": "Remote access and support software (TeamViewer SE, publicly listed)",
+    "industry_category": "technology",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "TeamViewer Germany GmbH",
+      "1E",
+      "Ubimax",
+      "Upskill",
+      "VISCOPIC"
+    ],
+    "sources": [
+      "https://ir.teamviewer.com/media/document/a6ae11ba-7913-4b99-a57b-46af559f0018/assets/TeamViewer_Annual_Report_2025.pdf?disposition=inline",
+      "https://www.marketscreener.com/news/teamviewer-hgb-full-year-2025-audited-mar-18-2026-teamviewer-annual-statements-2025-ce7e5ed8de80f127",
+      "https://en.wikipedia.org/wiki/TeamViewer_(company)",
+      "https://ir.teamviewer.com/media/document/3f13ddcb-f908-4e1d-8fe0-aa2aac0b5d02/assets/DE000A2YN900-Q2-2025-EQ-E-00.pdf?disposition=inline",
+      "https://www.eqs-news.com/news/corporate/teamviewer-delivered-on-fy-2025-pro-forma-guidance-and-reported-strong-8-adj-ebitda-growth-and-44-3-adj-ebitda-margin/e2f8c1f9-341a-488f-b5fd-e80c863e42be_en",
+      "https://www.permira.com/portfolio/our-portfolio/teamviewer",
+      "https://teamviewer.com/en/special/acquisitions/?amp=&amp=",
+      "https://app.dealroom.co/companies/teamviewer",
+      "https://www.crunchbase.com/organization/teamviewer",
+      "https://www.reveliolabs.com/companies/teamviewer/employees",
+      "https://www.surfe.com/companies/teamviewer"
+    ],
+    "confidence": "high"
+  },
+  {
+    "company_name": "DATEV",
+    "domain": "datev.de",
+    "employee_count": 9074,
+    "industry": "Software and IT services for tax advisors, auditors, lawyers and their clients",
+    "industry_category": "technology",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "DATEV International GmbH (100% owned)",
+      "DATEV Beteiligungen GmbH (100% owned)",
+      "DATEV.at GmbH (Austria)",
+      "DATEV KOINOS S.r.l. (Italy)",
+      "b4value.net GmbH (75% majority stake via DATEV Beteiligungen GmbH, full ownership planned after three years)"
+    ],
+    "sources": [
+      "https://www.lobbyregister.bundestag.de/media/b5/5b/817613/DATEV_Geschaeftsbericht_2025.pdf",
+      "https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen",
+      "https://en.wikipedia.org/wiki/DATEV",
+      "https://www.verband-e-rechnung.org/datev-uebernimmt-mehrheit-an-b4value-net/",
+      "https://handelsregister.ai/en/organizations/nuernberg/activities-of-holding-companies/datev-eg-b33268f60e422d2f23310e6780ffd873",
+      "https://top1000.at/firma/datev-at-gmbh/",
+      "https://www.datev.com/about-datev/company-structure"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Bechtle",
+    "domain": "bechtle.com",
+    "employee_count": 16360,
+    "industry": "IT services and IT e-commerce (IT solutions provider, cloud and managed services, hardware and software reselling)",
+    "industry_category": "technology",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "Bechtle Logistik & Service GmbH (Neckarsulm, Germany)",
+      "Bechtle Managed Services GmbH (Neckarsulm, Germany)",
+      "Bechtle-Comsoft GmbH (Neckarsulm, Germany)",
+      "Bechtle Financial Services AG (Berlin, Germany)",
+      "DriveWorks Group Limited (Thelwall, United Kingdom)"
+    ],
+    "sources": [
+      "https://reports.bechtle.com/annual-report/2025/consolidated-financial-statements/notes/subsidiaries-of-bechtle-ag.html",
+      "https://reports.bechtle.com/annual-report/2025/combined-management-report/company/the-bechtle-group.html",
+      "https://reports.bechtle.com/annual-report/2025/_assets/downloads/entire-bechtle-ar25.pdf?h=AJx7hVnV",
+      "https://financialfilings.com/filings/bechtle-ag/annual-report/2026/32997509/",
+      "https://www.bechtle.com/de-en/about-bechtle/company/bechtle-group-companies",
+      "https://zavia.ai/companies/bechtle-aktiengesellschaft-de-205079314/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "company_name": "Nemetschek",
+    "domain": "nemetschek.com",
+    "employee_count": 4061,
+    "industry": "Software for architecture, engineering, construction and operation (AEC/O), plus 3D media and entertainment",
+    "industry_category": "technology",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "ALLPLAN",
+      "Graphisoft",
+      "Vectorworks",
+      "Bluebeam",
+      "Maxon"
+    ],
+    "sources": [
+      "https://ir.nemetschek.com/en/annual-report-2025",
+      "https://www.nemetschek.com/sites/default/files/documents/NEM_AnnualReport_2025_EN.pdf",
+      "https://www.nemetschek.com/sites/default/files/documents/NEM_Sustainability%20Statement_2025_EN.pdf",
+      "https://www.nemetschek.com/en/company/brands",
+      "https://en.wikipedia.org/wiki/Nemetschek",
+      "https://en.wikipedia.org/wiki/Vectorworks",
+      "https://pitchbook.com/profiles/company/61059-25",
+      "https://www.reveliolabs.com/companies/nemetschek/employees"
+    ],
+    "confidence": "high"
+  },
+  {
+    "company_name": "Bosch",
+    "domain": "bosch.com",
+    "employee_count": 417859,
+    "industry": "Engineering and technology (automotive supplier, plus consumer goods, industrial technology, and building technology)",
+    "industry_category": "automotive",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "Bosch Thermotechnik GmbH",
+      "BSH Hausgeräte GmbH",
+      "ETAS GmbH",
+      "Bosch Rexroth AG",
+      "Bosch Power Tools (Robert Bosch Tool Corp.)"
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bosch_(company)",
+      "https://en.wikipedia.org/wiki/Robert_Bosch_GmbH",
+      "https://www.bosch-presse.de/pressportal/de/en/company-page.html",
+      "https://silicon-saxony.de/en/bosch-group-structure-reorganized",
+      "https://au.investing.com/news/stock-market-news/bosch-to-carve-out-auto-unit-into-separate-subsidiary-to-counter-asian-competition-4707986",
+      "https://en.wikipedia.org/wiki/Bosch_Thermotechnik",
+      "https://en.wikipedia.org/wiki/BSH_Hausger%C3%A4te",
+      "https://en.wikipedia.org/wiki/ETAS",
+      "https://en.wikipedia.org/wiki/Bosch_Rexroth",
+      "https://www.reveliolabs.com/companies/bosch-power-tools/employees"
+    ],
+    "confidence": "medium"
   }
 ]

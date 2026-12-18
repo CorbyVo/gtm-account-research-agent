@@ -3,7 +3,7 @@ import requests
 from dotenv import load_dotenv
 
 load_dotenv()
-token = os.getenv("HUBSPOT_ACCESS_TOKEN")
+token = os.getenv("HUBSPOT_TOKEN")
 if not token:
     raise SystemExit("HUBSPOT_TOKEN is missing in .env")
 

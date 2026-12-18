@@ -3,6 +3,8 @@ from datetime import date
 import os
 import requests
 from dotenv import load_dotenv
+import sys
+import json
 
 
 load_dotenv()
@@ -32,6 +34,20 @@ def build_digest(rows):
     return "\n".join(lines)
 
 
+def build_new_section(path="new_accounts.json"):
+    names = []
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as file:
+            names = json.load(file)
+
+    if not names:
+        return "\nNo new accounts in this run."
+
+    lines = ["", f"**New in this run: {len(names)}**"]
+    lines += [f"- {name}" for name in names]
+    return "\n".join(lines)
+
+
 OUTPUT_FILE = "digest.md"
 
 def save_digest(message, path=OUTPUT_FILE):
@@ -57,6 +73,7 @@ def send_to_slack(message):
 if __name__ == "__main__":
     rows = read_top_accounts()
     message = build_digest(rows)
+    message += "\n" + build_new_section()
     save_digest(message)
     print(f"Digest saved to {OUTPUT_FILE}")
 
@@ -65,3 +82,4 @@ if __name__ == "__main__":
         print("Digest sent to Slack")
     except Exception as e:
         print(f"Slack send failed: {e}")
+        sys.exit(1)
