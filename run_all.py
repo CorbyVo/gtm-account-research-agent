@@ -20,20 +20,29 @@ logging.basicConfig(
 def run_step(script):
     """Run one script. Return True if it finished without crashing."""
     logging.info("START %s", script)
-    result = subprocess.run(
-        [sys.executable, script],
-        cwd=PROJECT_DIR,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        env={**os.environ, "PYTHONIOENCODING": "utf-8"},
-    )
+    try:
+        result = subprocess.run(
+                [sys.executable, "-m", script],
+                cwd=PROJECT_DIR,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+                timeout= 1800,
+        )
+    except subprocess.TimeoutExpired:  
+        logging.error("FAILED %s: stopped after 30 minutes", script)
+        return False
+   
     if result.stdout:
         logging.info("Output of %s:\n%s", script, result.stdout.strip())
+    if result.stderr:  # log stderr even if the script succeeds
+        logging.warning("Stderr of %s:\n%s", script, result.stderr.strip())
     if result.returncode != 0:
-        logging.error("FAILED %s:\n%s", script, result.stderr.strip())
+        logging.error("FAILED %s (exit code %s)", script, result.returncode)
         return False
+    
     logging.info("OK %s", script)
     return True
 
@@ -42,16 +51,16 @@ def main():
     failed = []
 
     # If research fails, we can still score the records we already have.
-    if not run_step("main.py"):
-        failed.append("main.py")
+    if not run_step("gtm_agent.main"):
+        failed.append("gtm_agent.main")
 
     # Digest and sync need fresh scores, so they only run if scoring works.
-    if run_step("score.py"):
-        for script in ["digest.py", "hubspot_sync.py"]:
+    if run_step("gtm_agent.score"):
+        for script in ["gtm_agent.digest", "gtm_agent.hubspot_sync"]:
             if not run_step(script):
                 failed.append(script)
     else:
-        failed.append("score.py")
+        failed.append("gtm_agent.score")
         logging.error("Skipping digest and HubSpot sync (scores are outdated)")
 
     if failed:

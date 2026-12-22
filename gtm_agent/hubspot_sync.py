@@ -2,7 +2,8 @@ import os
 import requests
 from dotenv import load_dotenv
 import sys
-from merge import load_merged
+from gtm_agent.merge import load_merged
+import traceback
 
 load_dotenv()
 token = os.getenv("HUBSPOT_TOKEN")
@@ -62,11 +63,15 @@ if __name__ == "__main__":
     for company in load_merged():
         try:
             sync_company(company)
-        except requests.RequestException as error:  # one failure doesn't stop the loop
+        except requests.RequestException as error:  # HubSpot or network problem
             detail = error.response.text if error.response is not None else error
             print(f"Failed: {company['company_name']}: {detail}")
-            failed.append(company["company_name"]) 
+            failed.append(company["company_name"])
+        except Exception:  # new: anything else, e.g. a missing field
+            print(f"Failed: {company.get('company_name')}")
+            traceback.print_exc(file=sys.stdout)
+            failed.append(str(company.get("company_name")))
 
-    if failed:                                              
-        print("Failed companies:", ", ".join(failed))        
+    if failed:
+        print("Failed companies:", ", ".join(failed))
         sys.exit(1)

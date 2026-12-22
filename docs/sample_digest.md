@@ -1,4 +1,4 @@
-# Daily Account Digest (17.12.2026)
+# Daily Account Digest (22.12.2026)
 
 Start your day with these accounts:
 
@@ -30,16 +30,16 @@ Start your day with these accounts:
 - Why: Very large company (12,988 employees); energy (high security pressure); Germany (EU)
 - Next step: Contact the head of IT security
 
-**8. Siemens Healthineers** (Tier A, 85 pts)
+**8. Bosch** (Tier A, 85 pts)
+- Why: Very large company (417,859 employees); automotive (medium security pressure); Germany (EU)
+- Next step: Contact the head of IT security
+
+**9. Siemens Healthineers** (Tier A, 85 pts)
 - Why: Very large company (73,840 employees); medical technology (medium security pressure); Germany (EU)
 - Next step: Contact the head of IT security
 
-**9. STIHL** (Tier A, 85 pts)
+**10. STIHL** (Tier A, 85 pts)
 - Why: Very large company (20,246 employees); manufacturing (medium security pressure); Germany (EU)
-- Next step: Contact the head of IT security
-
-**10. Swisscom** (Tier A, 85 pts)
-- Why: Very large company (19,887 employees); telecommunications (high security pressure); Switzerland
 - Next step: Contact the head of IT security
 
 

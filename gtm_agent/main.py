@@ -1,21 +1,30 @@
 import sys
-from io_utils import read_companies, load_results, save_results
-from research import research_company
+from gtm_agent.io_utils import read_companies, load_results, save_results
+from gtm_agent.research import research_company
 import json                                        
+import traceback
 from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
 MAX_NEW_PER_RUN = 20
-NEW_FILE = Path("new_accounts.json")
+
+NEW_FILE = DATA_DIR / "new_accounts.json"
+COMPANIES_FILE = DATA_DIR / "companies.csv"
+RESEARCH_FILE = DATA_DIR / "research.json"
 
 def main():
-    companies = read_companies("companies.csv")
-    results = load_results("research.json")
+
+    new_accounts = []                              
+    NEW_FILE.write_text(json.dumps(new_accounts), encoding="utf-8")
+
+    companies = read_companies(COMPANIES_FILE)
+    results = load_results(RESEARCH_FILE)
     done = {r["domain"] for r in results}
     failed = []
     attempts = 0
-    new_accounts = []                              
-    NEW_FILE.write_text(json.dumps(new_accounts), encoding="utf-8")
+    
 
     for company in companies:
         name, domain = company["company_name"], company["domain"]
@@ -30,13 +39,14 @@ def main():
 
         try:
             results.append(research_company(name, domain))
-            save_results("research.json", results)
+            save_results(RESEARCH_FILE, results)
             done.add(domain)
             new_accounts.append(name)              
             NEW_FILE.write_text(json.dumps(new_accounts), encoding="utf-8") 
             print("Saved:", name)
-        except Exception as e:
-            print("Failed:", name, "-", e)
+        except Exception:
+            print("Failed:", name, domain)
+            traceback.print_exc(file=sys.stdout)
             failed.append(name)
 
     if failed:                                            

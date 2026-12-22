@@ -5,6 +5,10 @@ import requests
 from dotenv import load_dotenv
 import sys
 import json
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DOCS_DIR = Path(__file__).resolve().parent.parent / "docs"
 
 
 load_dotenv()
@@ -13,7 +17,7 @@ RANKED_FILE = "ranked_accounts.csv"
 TOP_N = 10
 
 
-def read_top_accounts(path=RANKED_FILE, n=TOP_N):
+def read_top_accounts(path=DATA_DIR / RANKED_FILE, n=TOP_N):
     with open(path, newline="", encoding="utf-8-sig") as file:
         rows = list(csv.DictReader(file))
     return rows[:n]
@@ -34,7 +38,7 @@ def build_digest(rows):
     return "\n".join(lines)
 
 
-def build_new_section(path="new_accounts.json"):
+def build_new_section(path=DATA_DIR / "new_accounts.json"):
     names = []
     if os.path.exists(path):
         with open(path, encoding="utf-8") as file:
@@ -48,7 +52,7 @@ def build_new_section(path="new_accounts.json"):
     return "\n".join(lines)
 
 
-OUTPUT_FILE = "digest.md"
+OUTPUT_FILE = DOCS_DIR / "digest.md"
 
 def save_digest(message, path=OUTPUT_FILE):
     with open(path, "w", encoding="utf-8") as file:
@@ -66,8 +70,13 @@ def send_to_slack(message):
     url = os.getenv("SLACK_WEBHOOK_URL")
     if not url:
         raise RuntimeError("SLACK_WEBHOOK_URL is missing in .env")
-    response = requests.post(url, json={"text": to_slack_format(message)}, timeout=10)
-    response.raise_for_status()
+    try:
+        response = requests.post(url, json={"text": to_slack_format(message)}, timeout=10)
+    except requests.RequestException as error:
+        # only the error type, never the URL
+        raise RuntimeError(f"Slack request failed: {type(error).__name__}") from None
+    if response.status_code != 200 or response.text != "ok":
+        raise RuntimeError(f"Slack returned {response.status_code}: {response.text[:200]}")
 
 
 if __name__ == "__main__":

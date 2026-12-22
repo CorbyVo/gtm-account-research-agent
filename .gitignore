@@ -2,6 +2,8 @@
 .venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 presentation_notes.md
 run.log
 new_accounts.json
+docs/digest.md

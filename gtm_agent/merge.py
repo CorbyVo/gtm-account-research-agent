@@ -1,5 +1,8 @@
 import csv
 import json
+from pathlib import Path
+
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
 def merge_records(ranked_rows, research_records):
@@ -13,7 +16,7 @@ def merge_records(ranked_rows, research_records):
     return merged
 
 
-def load_merged(ranked_path="ranked_accounts.csv", research_path="research.json"):
+def load_merged(ranked_path=DATA_DIR / "ranked_accounts.csv", research_path=DATA_DIR / "research.json"):
     with open(ranked_path, encoding="utf-8-sig", newline="") as f:
         ranked_rows = list(csv.DictReader(f))
     with open(research_path, encoding="utf-8") as f:
