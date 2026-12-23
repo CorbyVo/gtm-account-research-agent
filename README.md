@@ -1,5 +1,7 @@
 # GTM Account Research & Prioritization Agent 
 
+[▶ Watch the 2-minute demo](https://youtu.be/3GllO4wF6SI)
+
 An AI workflow that researches a list of companies, scores how well each one fits a cybersecurity awareness training vendor, sends a ranked digest to Slack and syncs the results to HubSpot.
 
 > Portfolio project that uses only public or synthetic data.

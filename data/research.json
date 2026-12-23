@@ -459,5 +459,142 @@
       "https://www.reveliolabs.com/companies/bosch-power-tools/employees"
     ],
     "confidence": "medium"
+  },
+  {
+    "company_name": "Fraport AG",
+    "domain": "fraport.com",
+    "employee_count": 20531,
+    "industry": "Airport operation and aviation services (airport operator with ground handling, security, and retail/real estate activities)",
+    "industry_category": "transport_and_logistics",
+    "country": "Germany",
+    "parent_company": null,
+    "subsidiaries": [
+      "Fraport Ground Services GmbH (100%)",
+      "FraSec Fraport Security Services GmbH / FraSec Unternehmensgruppe (100%)",
+      "Lima Airport Partners S.R.L. (Peru, approx. 80%)",
+      "Fraport Twin Star Airport Management AD (Bulgaria, 60%)",
+      "Fraport Regional Airports of Greece A S.A. (Greece, 65%)"
+    ],
+    "sources": [
+      "https://www.fraport.com/content/dam/fraport-company/documents/investoren/eng/publications/sustainability-reports/Fraport%20ESG%20Factbook%202025.pdf/_jcr_content/renditions/original./Fraport%20ESG%20Factbook%202025.pdf",
+      "https://www.fraport.com/content/dam/fraport-company/documents/investoren/eng/publications/annual-reports/Fraport_Annual_Report_2025.pdf/_jcr_content/renditions/original./Fraport_Annual_Report_2025.pdf",
+      "https://www.fraport.com/content/dam/fraport-company/documents/investoren/eng/general-annual-meeting/2026/documents-relating-to-agenda-item-1/Confirmed%20Financial%20Statements%20as%20of%20December%2031,%202025.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Confirmed%20Financial%20Statements%20as%20of%20December%2031,%202025.pdf",
+      "https://www.fraport.com/en/our-group/our-global-group-airports-and-companies.html",
+      "https://www.fraport.com/en/our-group/our-global-group-airports-and-companies/fraport-ground-services-gmbh.html",
+      "https://www.marketscreener.com/quote/stock/FRAPORT-AG-450725/news/Fraport-Combined-Management-Report-for-the-fiscal-year-2024-49599480/",
+      "https://en.wikipedia.org/wiki/Lima_Airport_Partners",
+      "https://zavia.ai/companies/fraport-ag-frankfurt-airport-services-worldwide-de-214328396/",
+      "https://en.wikipedia.org/wiki/Fraport",
+      "https://www.annual-report.fraport.com/annual-report/2024/en/group-notes-for-the-2024-fiscal-year/notes-to-the-consolidation-and-accounting-policies/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Talanx",
+    "domain": "talanx.com",
+    "employee_count": 31000,
+    "industry": "Insurance and financial services (primary insurance and reinsurance)",
+    "industry_category": "insurance",
+    "country": "Germany",
+    "parent_company": "HDI V.a.G. (HDI Haftpflichtverband der Deutschen Industrie V.a.G.), the largest majority shareholder of Talanx AG",
+    "subsidiaries": [
+      "Hannover Re (Hannover Rück SE), about 50.2% owned by Talanx AG",
+      "HDI Global SE (Industrial Lines)",
+      "Talanx Deutschland AG (Retail Germany)",
+      "Talanx International AG (Retail International)",
+      "Ampega Asset Management GmbH (asset management)"
+    ],
+    "sources": [
+      "https://www.unepfi.org/wordpress/wp-content/uploads/2026/03/2025_talanx-group-annual-sustainability-report.pdf",
+      "https://en.wikipedia.org/wiki/Talanx",
+      "https://www.hannover-re.com/74893/facts-and-figures",
+      "https://www.marketscreener.com/quote/stock/TALANX-AG-11603589/company/",
+      "https://www.talanx.com/media/files/investor-relations/pdf/ergebnisse/2024/q4/2024_talanx_ag_en_pw.pdf",
+      "https://www.globaldata.com/company-profile/talanx-ag/",
+      "https://www.companieshistory.com/talanx-ag/",
+      "https://leadiq.com/c/talanx/5cbeaf021d0000ce00efe72a",
+      "https://www.ad-hoc-news.de/boerse/news/ueberblick/talanx-ag-stock-de000tlx1005-dividend-and-solid-2024-results-keep/69372206"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Hannover Rück",
+    "domain": "hannover-rueck.de",
+    "employee_count": 3990,
+    "industry": "Reinsurance (property & casualty and life & health)",
+    "industry_category": "insurance",
+    "country": "Germany",
+    "parent_company": "Talanx AG",
+    "subsidiaries": [
+      "E+S Rückversicherung AG (Hannover, Germany)",
+      "Hannover Re Ireland DAC (Dublin, Ireland)",
+      "Hannover Rück Beteiligung Verwaltungs-GmbH (Hannover, Germany)",
+      "Hannover Re Real Estate Holdings, Inc. (Orlando, USA)",
+      "Hannover ReTakaful B.S.C. (Bahrain)"
+    ],
+    "sources": [
+      "https://assets.hannover-re.com/asset/533267266226/document_4h4ab0gp4h1ov5g6u7e8grs82e/2025_SFCR_HRGroup_E.pdf?content-disposition=inline",
+      "https://assets.hannover-re.com/asset/533267266226/document_ljvik4kbbp29t1c6s11fg3tb7d/2024_SFCR_HRSE_E.pdf?content-disposition=inline",
+      "https://assets.hannover-re.com/asset/533267266226/document_4kkrednlep1gb74ib73rqd8c7r",
+      "https://assets.hannover-re.com/asset/533267266226/document_pah09p1ln503jaqkm59a9p1a3g",
+      "https://assets.hannover-re.com/asset/533267266226/document_488r6iln1p44f2tqfh4ht1ri0i/SFCR_HRG_2023.pdf?content-disposition=inline",
+      "https://en.wikipedia.org/wiki/Hannover_Re",
+      "https://uk.finance.yahoo.com/quote/HNR1.VI/profile/",
+      "https://umbrex.com/resources/company-profiles/hannover-rueck/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "company_name": "Hamburger Hochbahn",
+    "domain": "hochbahn.de",
+    "employee_count": 6900,
+    "industry": "Public transport operator (urban rail, bus, and ferry services in Hamburg)",
+    "industry_category": "transport_and_logistics",
+    "country": "Germany",
+    "parent_company": "HGV Hamburger Gesellschaft für Vermögens- und Beteiligungsmanagement mbH (wholly owned by the Free and Hanseatic City of Hamburg)",
+    "subsidiaries": [
+      "FFG Fahrzeugwerkstätten Falkenried GmbH (100%)",
+      "HHW Hamburger Hochbahn-Wache GmbH (100%)",
+      "HADAG Seetouristik und Fährdienst AG (100%)",
+      "HSG Hanseatische Siedlungs-Gesellschaft mbH (100%)",
+      "HOCHBAHN U5 Projekt GmbH (100%)"
+    ],
+    "sources": [
+      "https://www.hochbahn.de/en/company/the-group",
+      "https://www.hochbahn.de/resource/blob/106698/47c7c6e2b4b788d164eec0620e60a19b/ub2024-eng-d-report-data.pdf",
+      "https://www.hochbahn.de/resource/blob/107306/44774c8aec49a343d4f6cd1749f4be56/ub2024-group-management-report-2024-data.pdf",
+      "https://www.hochbahn.de/resource/blob/53456/9fcc2ec653b477c01511c08303bd98d8/group-management-report-2022-data.pdf",
+      "https://www.hamburg.de/politik-und-verwaltung/behoerden/finanzbehoerde/themen/beteiligungsmanagement-stadtwirtschaft/beteiligungsbericht/konzern-hamburger-hochbahn-aktiengesellschaft-936328",
+      "https://www.hochbahn.de/de/karriere/hochbahn-als-arbeitgeber/karrierebereiche/tochter-und-beteiligungsgesellschaften/die-hochbahn-tochter-und-beteiligungsgesellschaften--4608",
+      "https://en.wikipedia.org/wiki/Hamburger_Hochbahn",
+      "https://www.wikidata.org/wiki/Q6442"
+    ],
+    "confidence": "high"
+  },
+  {
+    "company_name": "Uniper",
+    "domain": "uniper.energy",
+    "employee_count": 7238,
+    "industry": "Energy (power generation, gas trading and storage, LNG imports, energy supply)",
+    "industry_category": "energy",
+    "country": "Germany",
+    "parent_company": "UBG Uniper Beteiligungsholding GmbH (ultimately owned by the German state)",
+    "subsidiaries": [
+      "Uniper Global Commodities SE",
+      "Uniper Holding GmbH",
+      "Uniper Kraftwerke GmbH",
+      "Sydkraft AB (Sweden)",
+      "Uniper IT GmbH"
+    ],
+    "sources": [
+      "https://www.uniper.energy/investors/uniper-investment/business-and-key-financials",
+      "https://finance.yahoo.com/quote/UNPRF/profile/",
+      "https://leeway.tech/en/stock-of-the-week-history/uniper-the-state-owned-utility-learning-to-profit-again-but-not-yet-celebrating",
+      "https://en.wikipedia.org/wiki/Uniper",
+      "https://www.fortum.com/sites/default/files/investor-documents/fortum_uniper_offer_document_english_translation_.pdf",
+      "https://en.wikipedia.org/wiki/Sydkraft",
+      "https://www.energyconnects.com/news/utilities/2026/may/berlin-kicks-off-uniper-sale-as-it-eyes-utility-mega-deal/"
+    ],
+    "confidence": "medium"
   }
 ]
