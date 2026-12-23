@@ -1,4 +1,4 @@
-# GTM Account Research & Prioritization Agent
+# GTM Account Research & Prioritization Agent 
 
 An AI workflow that researches a list of companies, scores how well each one fits a cybersecurity awareness training vendor, sends a ranked digest to Slack and syncs the results to HubSpot.
 
@@ -147,6 +147,7 @@ Install [n8n](https://n8n.io) (`npm install -g n8n`) and start it with `scripts\
 
 ## Limitations
 
+- Each domain is researched only once to save API costs. Later changes, such as a new employee count or parent company, are not picked up, so scores and HubSpot fields can become outdated. To refresh a company, delete its record from data/research.json and run the pipeline again. A future version could re-research records after a set age, for example 90 days.
 - The PC and local n8n must be running at 08:00, otherwise the run is skipped without an alert. A hosted scheduler would solve this.
 - Research can be wrong or outdated. Each record includes sources and a confidence level.
 - Accounts with equal scores have no meaningful order.
