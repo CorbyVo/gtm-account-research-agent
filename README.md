@@ -1,148 +1,155 @@
 # GTM Account Research & Prioritization Agent
 
-An AI workflow that researches a list of companies, scores how good a
-customer each would be for a cybersecurity awareness-training product,
-and produces a ranked list for sales reps. It runs on a schedule, so the
-list is ready every weekday morning.
+An AI workflow that researches a list of companies, scores how well each one fits a cybersecurity awareness training vendor, sends a ranked digest to Slack and syncs the results to HubSpot.
 
-## Pipeline
+> Portfolio project that uses only public or synthetic data.
 
-n8n schedule (weekdays 08:00) -> `run_all.py`:
+## The problem
 
-companies.csv -> AI research agent -> scoring -> daily digest (Slack) -> HubSpot sync
+Sales reps spend time researching accounts by hand and deciding whom to contact first. This project automates that: reps start the day with a ranked list, a reason for each account and a suggested next step.
 
-| Step | Script | Result |
-|---|---|---|
-| Research | `main.py` | `research.json` |
-| Scoring | `score.py` | `ranked_accounts.csv` |
-| Digest | `digest.py` | top 10 in `digest.md` and Slack |
-| CRM sync | `hubspot_sync.py` | companies created or updated in HubSpot |
+**Estimated time saved:** about 15 minutes of manual research per new account, so roughly 2.5 hours for 10 accounts. This is an assumption, not a measurement.
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Language | Python |
+| AI research | Claude API (Haiku) with web search and structured output |
+| Automation | n8n (self-hosted), Node.js |
+| CRM | HubSpot API |
+| Notifications | Slack incoming webhook |
+| Libraries | `anthropic`, `requests`, `python-dotenv` |
+| Testing | pytest |
+
+## Architecture
+
+```mermaid
+flowchart TD
+    N["n8n schedule<br>weekdays 08:00"] --> R[run_all.py]
+    C[(companies.csv)] --> M
+    R --> M["1. Research new domains<br>Claude API + web search"]
+    M --> J[(research.json)]
+    J --> SC["2. Rule-based scoring"]
+    SC --> RA[(ranked_accounts.csv)]
+    RA --> D["3. Top 10 digest"]
+    D --> S[Slack]
+    RA --> H["4. CRM sync"]
+    J --> H
+    H --> HS[HubSpot]
+    N -. on failure .-> F[Slack alert]
+```
+
+See a [sample digest](docs/sample_digest.md).
 
 ## Project structure
 
-    gtm-account-research-agent/
-    |-- run_all.py            # entry point: runs the four steps, writes run.log
-    |-- main.py               # step 1: researches new companies -> research.json
-    |-- research.py           # Claude call with web search and structured output
-    |-- io_utils.py           # read/write helpers for the CSV and JSON files
-    |-- score.py              # step 2: scores and ranks -> ranked_accounts.csv
-    |-- scoring.py            # scoring rules (no file access, no API calls)
-    |-- digest.py             # step 3: top 10 digest -> digest.md and Slack
-    |-- merge.py              # joins ranked_accounts.csv with research.json
-    |-- hubspot_sync.py       # step 4: creates or updates companies in HubSpot
-    |-- setup_properties.py   # one-time: creates the custom HubSpot properties
-    |-- check_hubspot.py      # one-time: tests the HubSpot connection
-    |-- notify_failure.py     # Slack alert, used by the n8n error path
-    |-- companies.csv         # input: company_name, domain
-    |-- requirements.txt      # Python packages
-    |-- research.json         # output of step 1
-    |-- ranked_accounts.csv   # output of step 2
-    |-- digest.md             # output of step 3
-    |-- run.log               # log of the last runs (not in Git)
-    |-- new_accounts.json     # companies researched in the last run (not in Git)
-    `-- .env                  # API keys (not in Git)
+```text
+gtm-account-research-agent/
+│
+├── gtm_agent/
+│   ├── __init__.py             # Marks the folder as a package
+│   ├── main.py                 # Step 1: research new companies
+│   ├── research.py             # Claude call with web search
+│   ├── io_utils.py             # CSV and JSON helpers
+│   ├── scoring.py              # Scoring rules
+│   ├── score.py                # Step 2: score and rank
+│   ├── digest.py               # Step 3: digest to file and Slack
+│   ├── merge.py                # Joins ranking and research data
+│   ├── hubspot_sync.py         # Step 4: HubSpot sync
+│   └── notify_failure.py       # Slack alert on failed runs
+│
+├── data/
+│   ├── companies.csv           # Input list
+│   ├── research.json           # Research results
+│   └── ranked_accounts.csv     # Scored and ranked accounts
+│
+├── docs/
+│   └── sample_digest.md        # Example Slack digest
+│
+├── scripts/
+│   ├── check_key.py            # Tests the Claude API key
+│   ├── check_hubspot.py        # Tests the HubSpot connection
+│   ├── setup_properties.py     # Creates the HubSpot properties
+│   └── start_n8n.bat           # Starts n8n
+│
+├── tests/
+│   ├── test_pipeline.py        # Formatting and merge tests
+│   └── test_scoring.py         # Scoring rule tests
+│
+├── run_all.py                  # Runs the whole pipeline
+├── requirements.txt            # Python packages
+└── .env.example                # Template for API keys
+```
 
-## How to run
+## Scoring logic
 
-1. Install the requirements:
+The AI only does the research. The score comes from fixed rules, so it is reproducible, explainable and costs no API calls.
 
-        pip install -r requirements.txt
-
-2. Create a `.env` file in the project folder with your keys:
-
-        ANTHROPIC_API_KEY=...
-        SLACK_WEBHOOK_URL=...
-        HUBSPOT_TOKEN=...
-
-3. Create the custom HubSpot properties (once):
-
-        python setup_properties.py
-
-4. Run the whole pipeline:
-
-        python run_all.py
-
-`run_all.py` runs all four steps and writes the output to `run.log`. If a
-step fails, the run ends with an error. If scoring fails, the digest and
-HubSpot sync are skipped, so no outdated scores are sent.
-
-Each step can also be run alone, for example `python score.py`.
-
-## Automation (n8n)
-
-A local n8n workflow, "GTM daily run", starts `run_all.py` without a manual
-step:
-
-    Schedule Trigger (cron 0 8 * * 1-5, Europe/Berlin)
-      -> Execute Command: run_all.py
-           on error -> Execute Command: notify_failure.py (Slack alert)
-
-- The schedule runs on weekdays at 08:00 (Europe/Berlin).
-- If a run fails, `notify_failure.py` posts a short message to Slack, and
-  the details are in `run.log`.
-- Secrets stay in `.env`. n8n only runs the commands and holds no keys.
-- The Execute Command node is disabled by default in n8n 2.x. Start n8n
-  with it enabled (PowerShell):
-
-        $env:NODES_EXCLUDE="[]"
-        n8n start
-
-## Input
-
-The input is `companies.csv` (columns: `company_name`, `domain`).
-In a real setup, this list could later come from HubSpot or a lead
-export instead of a CSV.
-
-## Cost control
-
-- Only new domains are researched. Saved companies are skipped.
-- At most 20 research attempts per run (`MAX_NEW_PER_RUN` in `main.py`).
-  The rest waits for the next run.
-- A failed research attempt is not saved, so the next run tries it again.
-- The digest shows how many new accounts were researched in the run.
-
-## Scoring rules
-
-Score = Size + Industry + Region (max 100). Rule-based with no API calls,
-so it is free, reproducible and explainable.
+**Score = Size + Industry + Region** (max 100)
 
 | Signal | Rule | Max |
 |---|---|---|
-| Size (employees) | <50: 0, 50-249: 15, 250-999: 25, 1000-4999: 35, 5000+: 40, unknown: 0 (noted in reason) | 40 |
-| Industry | high pressure: 35, medium pressure: 20, all others: 0 (see below) | 35 |
+| Size (employees) | under 50: 0, 50–249: 15, 250–999: 25, 1000–4999: 35, 5000+: 40, unknown: 0 | 40 |
+| Industry | high pressure: 35, medium pressure: 20, others: 0 | 35 |
 | Region | EU incl. Germany: 25, Switzerland: 10, elsewhere: 0 | 25 |
 
-- **High pressure:** banking, insurance, financial_services, healthcare,
-  pharmaceuticals, energy, water_and_waste, telecommunications,
-  transport_and_logistics, public_sector
-- **Medium pressure:** technology, medical_technology, manufacturing,
-  automotive, chemicals, food_and_agriculture
+- **High pressure:** banking, insurance, financial services, healthcare, pharmaceuticals, energy, water and waste, telecommunications, transport and logistics, public sector
+- **Medium pressure:** technology, medical technology, manufacturing, automotive, chemicals, food and agriculture
 
-Priority tier: **A** >= 75, **B** 50-74, **C** < 50.
+**Priority tier:** A is 75 or more, B is 50–74, C is below 50.
 
-Industry groups are inspired by NIS2 and partly a sales judgement.
-Region is a simplified proxy for regulatory pressure (e.g. NIS2, or DORA
-for financial firms). The score does not check whether a law applies to a
-company.
+Industry groups are inspired by NIS2 and partly a sales judgement. Region is a simple proxy for regulatory pressure. The score does not check whether a law applies to a company.
 
-Test the scoring rules with `python scoring.py`.
+## How to run
+
+Commands are for Windows PowerShell. You need Python, Git, an Anthropic API key, a Slack incoming webhook and a HubSpot account.
+
+**1. Install**
+
+```powershell
+git clone https://github.com/CorbyVo/gtm-account-research-agent.git
+cd gtm-account-research-agent
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+Copy-Item .env.example .env
+```
+
+**2. Configure**
+
+Fill in `ANTHROPIC_API_KEY`, `SLACK_WEBHOOK_URL` and `HUBSPOT_TOKEN` in `.env`. The HubSpot Service Key needs the scopes `crm.objects.companies.read`, `crm.objects.companies.write` and `crm.schemas.companies.write`. Then create the custom properties once:
+
+```powershell
+python scripts\setup_properties.py
+```
+
+**3. Run**
+
+Add companies to `data/companies.csv` (columns `company_name,domain`), then:
+
+```powershell
+python run_all.py          # whole pipeline, logs to run.log
+python -m pytest -v        # tests
+```
+
+Single steps run as modules, for example `python -m gtm_agent.score`. Only new domains are researched, with at most 20 attempts per run to control API cost.
+
+**4. Schedule (optional)**
+
+Install [n8n](https://n8n.io) (`npm install -g n8n`) and start it with `scripts\start_n8n.bat`. Create a workflow (timezone `Europe/Berlin`):
+
+1. Schedule Trigger with cron `0 8 * * 1-5`.
+2. Execute Command, with On Error set to "Continue (using error output)":
+   `cd /d "C:\path\to\project" && ".venv\Scripts\python.exe" run_all.py`
+3. Execute Command on the error output:
+   `cd /d "C:\path\to\project" && ".venv\Scripts\python.exe" -m gtm_agent.notify_failure`
 
 ## Limitations
 
-- The schedule uses a local n8n, so the PC must be on and n8n must be
-  running at 08:00. Otherwise that day's run is skipped, with no alert.
-  Upgrade path: hosted n8n or GitHub Actions.
-- A company whose research always fails is retried on every run and uses
-  one of the 20 slots each time.
-- Companies removed from `companies.csv` are not deleted in HubSpot.
-- Several companies can reach the same score, so their order is arbitrary.
-
-## Data
-
-Only public or synthetic data is used. No real customer data.
-
-## Status
-
-Built version by version (V0 to V6).
-V0 to V5 are done (setup, research, scoring, digest, HubSpot sync,
-automation). Current version: V6 (polish).
+- The PC and local n8n must be running at 08:00, otherwise the run is skipped without an alert. A hosted scheduler would solve this.
+- Research can be wrong or outdated. Each record includes sources and a confidence level.
+- Accounts with equal scores have no meaningful order.
+- A company whose research always fails is retried every run and uses one of the 20 attempts.
+- HubSpot sync does not delete removed companies or sync subsidiaries.
+- The input is a CSV. Later, it could come from HubSpot or a lead export.
